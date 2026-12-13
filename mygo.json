@@ -1,0 +1,13 @@
+{
+  "name": "Faro",
+  "identifier": "com.maluns.faro",
+  "version": "0.1.0",
+  "out": "dist",
+  "i18n": {
+    "dir": "locales",
+    "source": "zh-Hans"
+  },
+  "linux": {
+    "webview": false
+  }
+}
